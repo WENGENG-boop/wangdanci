@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "android": {
+    "version": "1.0.1",
+    "build": 7,
+    "minBuild": 1,
+    "publishedAt": "2026-11-27",
+    "notes": [
+      "换手机或重装后登录，连胜天数、常见词进度、已刷词数和进阶词进度都会从云端恢复",
+      "偏旁库打开更快，搜索时偏旁本身排在最前",
+      "进阶词按 CEFR 等级由易到难，不再把生僻短词排在最前",
+      "答完一个词的解析页提示“左右滑，继续”；长释义不再压住顶部按钮",
+      "导出学习记录可以直接分享为文件",
+      "新增检查更新：设置 → 版本，或打开 App 时自动提示"
+    ],
+    "page": "https://github.com/WENGENG-boop/wangdanci/releases/tag/v1.0.1",
+    "apk": {
+      "sha256": "47b254aa4e1f4fda1ced2c9e1945a867708e56f84bc37e0d111c39476ab184e9",
+      "size": 55938857,
+      "urls": [
+        "https://wdc.weo.asia/dl/wangdanci-1.0.1.apk",
+        "https://github.com/WENGENG-boop/wangdanci/releases/download/v1.0.1/wangdanci-1.0.1.apk"
+      ]
+    }
+  }
+}
