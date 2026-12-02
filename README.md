@@ -13,8 +13,8 @@
 
 | 下载地址 | 说明 |
 | --- | --- |
-| [GitHub Releases](https://github.com/WENGENG-boop/wangdanci/releases/latest) | 最新正式包 |
-| [wdc.weo.asia/dl/wangdanci-1.1.0.apk](https://wdc.weo.asia/dl/wangdanci-1.1.0.apk) | 国内镜像 |
+| [wdc.weo.asia/dl/wangdanci-1.1.0.apk](https://wdc.weo.asia/dl/wangdanci-1.1.0.apk) | 国内推荐 |
+| [GitHub Releases](https://github.com/WENGENG-boop/wangdanci/releases/latest) | 备用 |
 
 安装包 SHA-256：`21424e1f3d4a32cf80fbc8dd8d3d4a0fc25b884b770ce3b8dbc4cc9eef234344`
 
