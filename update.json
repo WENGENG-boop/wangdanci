@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.0.1",
-    "build": 7,
+    "version": "1.1.0",
+    "build": 8,
     "minBuild": 1,
-    "publishedAt": "2026-11-27",
+    "publishedAt": "2026-12-02",
     "notes": [
-      "换手机或重装后登录，连胜天数、常见词进度、已刷词数和进阶词进度都会从云端恢复",
-      "偏旁库打开更快，搜索时偏旁本身排在最前",
-      "进阶词按 CEFR 等级由易到难，不再把生僻短词排在最前",
-      "答完一个词的解析页提示“左右滑，继续”；长释义不再压住顶部按钮",
-      "导出学习记录可以直接分享为文件",
-      "新增检查更新：设置 → 版本，或打开 App 时自动提示"
+      "全新 V2 核心象义三阶段刷词：偏旁入门 → 整词核心象义组装 → 同词根兄弟词连刷",
+      "进阶词新增三路核心象义讲解（可拆偏旁 / 同源熟词锚点 / 整词画面 + 同形异源提醒）",
+      "首页焕新居中画报排版，新增「今日一旁」与下拉快捷查词，支持按英文、偏旁或核心意思检索",
+      "查词详情页全面升级：核心象义漏斗、构词拆解、朱红高亮例句与同源熟词直达",
+      "分享卡片支持一键复制图片到剪贴板，安卓端支持直接分享纯图片到其他应用",
+      "优化阶段 2/3 推词与云端 14 天抽查同步，多设备学习进度更一致"
     ],
-    "page": "https://github.com/WENGENG-boop/wangdanci/releases/tag/v1.0.1",
+    "page": "https://github.com/WENGENG-boop/wangdanci/releases/tag/v1.1.0",
     "apk": {
-      "sha256": "47b254aa4e1f4fda1ced2c9e1945a867708e56f84bc37e0d111c39476ab184e9",
-      "size": 55938857,
+      "sha256": "21424e1f3d4a32cf80fbc8dd8d3d4a0fc25b884b770ce3b8dbc4cc9eef234344",
+      "size": 56562213,
       "urls": [
-        "https://wdc.weo.asia/dl/wangdanci-1.0.1.apk",
-        "https://github.com/WENGENG-boop/wangdanci/releases/download/v1.0.1/wangdanci-1.0.1.apk"
+        "https://github.com/WENGENG-boop/wangdanci/releases/download/v1.1.0/wangdanci-1.1.0.apk",
+        "https://wdc.weo.asia/dl/wangdanci-1.1.0.apk"
       ]
     }
   }

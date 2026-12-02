@@ -9,14 +9,14 @@
 
 ## 下载安卓版
 
-**最新版本：1.0.1（2026-11-27）** · [更新内容](CHANGELOG.md)
+**最新版本：1.1.0（2026-12-02）** · [更新内容](CHANGELOG.md)
 
 | 下载地址 | 说明 |
 | --- | --- |
-| [wdc.weo.asia/dl/wangdanci-1.0.1.apk](https://wdc.weo.asia/dl/wangdanci-1.0.1.apk) | 国内推荐 |
-| [GitHub Releases](https://github.com/WENGENG-boop/wangdanci/releases/latest) | 备用 |
+| [GitHub Releases](https://github.com/WENGENG-boop/wangdanci/releases/latest) | 最新正式包 |
+| [wdc.weo.asia/dl/wangdanci-1.1.0.apk](https://wdc.weo.asia/dl/wangdanci-1.1.0.apk) | 国内镜像 |
 
-安装包 SHA-256：`47b254aa4e1f4fda1ced2c9e1945a867708e56f84bc37e0d111c39476ab184e9`
+安装包 SHA-256：`21424e1f3d4a32cf80fbc8dd8d3d4a0fc25b884b770ce3b8dbc4cc9eef234344`
 
 要求 Android 7.0 及以上。iOS 版请留意官网。
 
